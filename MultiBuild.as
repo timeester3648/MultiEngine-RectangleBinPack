@@ -3,6 +3,10 @@ void main(MultiBuild::Workspace& workspace) {
 	auto properties = project.properties();
 
 	project.name("RectangleBinPack");
+
+	// Note: has no license file, the readme says that it is public domain
+	project.license("./Readme.txt");
+
 	properties.binary_object_kind(MultiBuild::BinaryObjectKind::eStaticLib);
 
 	project.include_own_required_includes(true);
